@@ -1,4 +1,4 @@
-## Seja Bem-Vindo(a) ao perfil Darkcode111 🍷🗿
+## Seja Bem-Vindo(a)
 
  <div>
    <a href="https://github.com/DarkCode111">
